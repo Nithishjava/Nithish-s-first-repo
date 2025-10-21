@@ -11,5 +11,7 @@ public class Main {
     Book book1 = new Book("Intro to Git", 499.99);
     Book book2 = new Book("Gautam is selling", 2.99);
     System.out.println("Welcome to Online Java!! Happy Coding :)");
+  
+    book1.getBookInfo();
   }
 }

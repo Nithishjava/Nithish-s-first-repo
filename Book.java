@@ -1,12 +1,20 @@
 public class Book{
     
-    String title;
-    double price;
+    private String title;
+    private double price;
     
     public Book(String title, double price){
         
         this.title = title;
         this.price = price;
+    }
+    
+    public String getTitle(){
+        
+        return title;
+    }
+    public void getBookInfo(){
+        System.out.println(title + " - " + price);
     }
     
 }
