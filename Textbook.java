@@ -7,6 +7,19 @@ public class Textbook extends Book{
         super(title, price);
         this.editionNumber = editionNumber;
         
+    }
+    public String getBookInfo(){
         
+        return super.getBookInfo() + " - " + editionNumber;
+    }
+    public int getEdition(){
+        return editionNumber;
+    }
+    public boolean canSubstituteFor(Textbook substitute){
+        if(substitute.equals(super.getTitle()) && substitute.getEdition() == getEdition()){
+            return true;
+        }else{
+            return false;
+        }
     }
 }
